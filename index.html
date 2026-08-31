@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FocusFlow - Student Task Planner</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="container">
+    <header>
+      <p class="eyebrow">AWS Weekend Showcase</p>
+      <h1>FocusFlow</h1>
+      <p class="subtitle">A simple student task planner that turns a busy day into a clear plan.</p>
+    </header>
+
+    <section class="card">
+      <div class="input-row">
+        <input id="taskInput" type="text" placeholder="Add a task..." maxlength="80">
+        <select id="priority">
+          <option value="High">High</option>
+          <option value="Medium" selected>Medium</option>
+          <option value="Low">Low</option>
+        </select>
+        <button id="addBtn">Add</button>
+      </div>
+      <div class="stats">
+        <span id="count">0 tasks</span>
+        <button id="clearBtn" class="ghost">Clear completed</button>
+      </div>
+      <ul id="taskList"></ul>
+      <p id="empty" class="empty">No tasks yet. Add your first task above.</p>
+    </section>
+
+    <footer>FocusFlow • Built for the AWS Builder Center Weekend Showcase</footer>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
